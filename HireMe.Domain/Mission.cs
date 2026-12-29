@@ -9,7 +9,7 @@ public class Mission
 
     public Mission(int id, string title, decimal budget)
     {
-        if (budget <= 0) throw new ArgumentException("A budget must be positive.");
+        if (budget < 0) throw new ArgumentException("A budget must be positive.");
 
         Id = id;
         Title = title;
