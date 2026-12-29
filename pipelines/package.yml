@@ -14,7 +14,7 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  feed: https://pkgs.dev.azure.com/hchadli/HireMe-demo/_packaging/hireme/nuget/v3/index.json
+  feed: https://pkgs.dev.azure.com/hchadli/HireMe-demo/_packaging/hireme-packages/nuget/v3/index.json
 
 steps:
   - task: UseDotNet@2
